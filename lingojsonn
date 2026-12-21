@@ -1,0 +1,9 @@
+{
+  "name": "Lingo app",
+  "short_name": "Lingo-app",
+  "description": "Til o'rganish ilovasi",
+  "start_url": "./lingo-ilova.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a"
+}
